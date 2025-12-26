@@ -25,12 +25,12 @@ const Accordian = () => {
   return (
     <div className="wrapper">
       <button onClick={() => setEnableMultiSelection(!enableMultiSelection)}>
-        Enable Multi Selection
+       Multi Selection <span>{enableMultiSelection?"ON":"OFF"}</span> 
       </button>
       <div className="accordian">
         {data && data.length > 0 ? (
-          data.map((dataItem) => (
-            <div className="item">
+          data.map((dataItem,index) => (
+            <div className="item" key={index}>
               <div
                 onClick={
                   enableMultiSelection

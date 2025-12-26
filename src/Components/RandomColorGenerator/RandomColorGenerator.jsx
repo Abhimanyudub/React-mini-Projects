@@ -37,9 +37,9 @@ const RandomColorGenerator = () => {
         cursor:'pointer',
         
     }}>
-        <button onClick={()=>setTypeOfColor('hex')}>Generate HEX Color</button>
-        <button onClick={()=>setTypeOfColor('rgb')}>Generate RGB Color</button>
-        <button onClick={typeOfColor === 'hex'? handleCreateRandomHexColor :handleCreateRandomRGBColor}>Generate Random Color</button>
+        <button className='b1' onClick={()=>setTypeOfColor('hex')}>Generate HEX Color</button>
+        <button className='b2' onClick={()=>setTypeOfColor('rgb')}>Generate RGB Color</button>
+        <button className='b3' onClick={typeOfColor === 'hex'? handleCreateRandomHexColor :handleCreateRandomRGBColor}>Generate Random Color</button>
 
         <div style={{
             display:"flex",
