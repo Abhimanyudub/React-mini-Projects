@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+button{
+   margin-top: 40px;
+   margin-bottom: 100px;
+   margin-left: 250px;
+   width: max(10vw,120px);
+   height: max(6vh,20px);
+   border-radius: 20px;
+   
+}
